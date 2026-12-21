@@ -36,9 +36,9 @@
 
 *Multi-subnet architectures, VLSM addressing, ACL filtering, and inter-VLAN routing.*
 
-* **[Segmented Small-Office Campus](labs/packet-tracer/segmented-campus-lab)** — Inter-VLAN routing (ROAS), 802.1Q trunking, DHCP, SSHv2/L2 port hardening, and Guest ACL isolation on Catalyst 9200L & PT8200 · [Download .pkt](assets/pkt/segmented-campus-lab.pkt)
+* **[Segmented Small-Office Campus](labs/packet-tracer/segmented-campus-lab)** - Inter-VLAN routing (ROAS), 802.1Q trunking, DHCP, SSHv2/L2 port hardening, and Guest ACL isolation on Catalyst 9200L & PT8200 · [Download .pkt](/assets/segmented-campus-lab.pkt)
 <!-- ADD NEW PACKET TRACER LABS BELOW (copy labs/packet-tracer-template.md to labs/packet-tracer/<lab-slug>.md):
-* **[Lab Title](labs/packet-tracer/your-lab-file)** — One-line summary of topology & objective · [Download .pkt](assets/pkt/your-lab-file.pkt)
+* **[Lab Title](labs/packet-tracer/your-lab-file)** - One-line summary of topology & objective · [Download .pkt](assets/pkt/your-lab-file.pkt)
 -->
 
 ---
@@ -49,5 +49,5 @@
 
 * *(Physical hardware lab write-ups coming soon)*
 <!-- ADD NEW HARDWARE LABS BELOW (copy labs/hardware-template.md to labs/hardware/<lab-slug>.md):
-* **[Lab Title](labs/hardware/your-lab-file)** — One-line summary of hardware, goal & outcome
+* **[Lab Title](labs/hardware/your-lab-file)** - One-line summary of hardware, goal & outcome
 -->
